@@ -27,9 +27,9 @@ OUT = os.path.join(paths.ROOT, "docs", "images")
 COLOURS = {"person": (60, 200, 60), "vehicle": (255, 160, 40), "animal": (60, 140, 255), "object": (230, 60, 230)}
 
 DEMOS = [
-    dict(name="drive_off", video="meva/2018-03-07.16-50-00.16-55-00.bus.G340", q="Did a car drive off?",
-         a="Yes. The SUV started moving at 16:50:08.", t=(6.0, 12.5), crop=(640, 20, 1360, 300),
-         kinds={"vehicle"}, focus={10}, focus_only=True, width=560),
+    dict(name="person", video="urbantracker/atrium", q="Was anyone spotted on camera?",
+         a="Yes. Person #2, seen from 10:31:14 to 10:31:19.", t=(14.0, 19.2), crop=None,
+         kinds={"person"}, focus={2}, width=480, colors=128, interp=True),
     dict(name="red_car", video="meva/2018-03-07.16-50-00.16-55-00.bus.G340", q="Did any car drive off after 4:53 pm?",
          a="Yes. Car #6 started moving at 16:53:34.", t=(212.5, 221.5), crop=(860, 0, 1580, 300),
          kinds={"vehicle"}, focus={6}, width=480, colors=128),
@@ -66,6 +66,33 @@ def boxes_at(store, frame, fps, kinds, tol=None):
             a = json.loads(attrs or "{}")
             if eid not in seen and box and not a.get("rejected_as") and t0 <= t <= t1:
                 out.append((eid, tuple(json.loads(box)), "object", a.get("name") or label))
+    return out
+
+
+def interp_boxes(store, frame, fps, kinds, reach=12):
+    """Boxes at a frame, linearly interpolated between the stored observations either side (memories built from
+    low-frame-rate footage keep one box every few frames, so the nearest one would lag a walking person)."""
+    rows = store.con.execute(
+        "SELECT o.entity_id, o.frame, o.x1, o.y1, o.x2, o.y2, e.kind, e.label, e.attrs FROM observations o "
+        "JOIN entities e ON e.video_id=o.video_id AND e.id=o.entity_id WHERE o.video_id=1 AND o.frame BETWEEN ? AND ? "
+        "ORDER BY o.frame", (frame - reach, frame + reach)).fetchall()
+    by = {}
+    for eid, f, x1, y1, x2, y2, kind, label, attrs in rows:
+        a = json.loads(attrs or "{}")
+        if kind in kinds and not a.get("rejected_as"):
+            by.setdefault(eid, []).append((f, np.array([x1, y1, x2, y2]), kind, a.get("name") or label))
+    out = []
+    for eid, obs in by.items():
+        before = [o for o in obs if o[0] <= frame]
+        after = [o for o in obs if o[0] >= frame]
+        if before and after:
+            (f0, b0, kind, name), (f1, b1, _, _) = before[-1], after[0]
+            w = 0.0 if f1 == f0 else (frame - f0) / (f1 - f0)
+            out.append((eid, tuple(b0 + w * (b1 - b0)), kind, name))
+        else:
+            near = min(obs, key=lambda o: abs(o[0] - frame))
+            if abs(near[0] - frame) <= max(1, int(fps / 3)):
+                out.append((eid, tuple(near[1]), near[2], near[3]))
     return out
 
 
@@ -131,7 +158,8 @@ def make(d, fps_out=6):
         if img is None:
             continue
         clock = (start + timedelta(seconds=t)).strftime("%H:%M:%S")
-        bx = boxes_at(store, f, fps, d["kinds"], tol=int(fps) if d.get("still") else None)
+        bx = interp_boxes(store, f, fps, d["kinds"]) if d.get("interp") else \
+            boxes_at(store, f, fps, d["kinds"], tol=int(fps) if d.get("still") else None)
         if d.get("focus_only"):
             bx = [b for b in bx if b[0] in d["focus"]]
         body = render(img, bx, d["focus"], d["crop"], d["width"], clock)

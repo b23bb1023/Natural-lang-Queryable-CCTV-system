@@ -58,12 +58,12 @@ never tuned on, and every answer was checked against the dataset's human labels.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/demo_drive_off.gif" alt="Did a car drive off?" width="100%"><br>
-<b>"Did a car drive off?"</b><br>Yes. The SUV started moving at 16:50:08.<br>
-<sub>Car park outside a bus station, 1080p</sub></td>
+<td width="50%"><img src="docs/images/demo_person.gif" alt="Was anyone spotted on camera?" width="100%"><br>
+<b>"Was anyone spotted on camera?"</b><br>Yes. Person #2, seen from 10:31:14 to 10:31:19.<br>
+<sub>Indoor atrium, high camera</sub></td>
 <td width="50%"><img src="docs/images/demo_red_car.gif" alt="Did any car drive off after 4:53 pm?" width="100%"><br>
 <b>"Did any car drive off after 4:53 pm?"</b><br>Yes. Car #6 started moving at 16:53:34.<br>
-<sub>Same car park, three and a half minutes later</sub></td>
+<sub>Car park outside a bus station, 1080p</sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/images/demo_bear.gif" alt="Did any animal come by?" width="100%"><br>
