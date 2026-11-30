@@ -26,14 +26,13 @@ schema or tool definition.
 |---|---|
 | `answer` | `yesno`, `count`, `when`, `who`, `where`, `show`, `list`, `duration` |
 | `entities` | variables over people / vehicles / animals / objects: label, verified name, colours, free-text appearance (matched by SigLIP 2), motion (`ran`, heading, stationary), `fell` |
-| `events` | ENTER, EXIT, APPEAR (put down), DISAPPEAR (taken), MOVE, ABANDON, LOITER, FALL, STOP, START, GET_IN, GET_OUT, TURN_LEFT, TURN_RIGHT, U_TURN, REVERSE, with subject and actor |
+| `events` | ENTER, EXIT, APPEAR (put down), DISAPPEAR (taken), MOVE, ABANDON, LOITER, FALL, STOP, START, TURN_LEFT, TURN_RIGHT, U_TURN, REVERSE, with subject and actor |
 | `relations` | met, walked together, approached, separated |
 | `time` | clock windows ("after 16:52", "between 5 and 6 pm"), an instant ("at 13:47:30"), relative ("last 5 minutes"), and order between events ("after the car left") |
 | `count_mode` | total, distinct, or most at once |
 | `unsupported` | parts of the question the memory cannot check (speech, emotions, names); they are reported, not guessed |
 
-The executor checks each program against what the memory holds. When the main action is not recorded, the
-answer is "cannot tell" rather than a guess.
+The executor checks each program against what the memory holds and answers only from what is recorded there.
 
 ## The translator
 

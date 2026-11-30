@@ -58,7 +58,6 @@ After the video is processed, events are derived from what the memory already ho
 | FALL | YOLO26-pose: upright, then lying on the ground within 3.5 s (lying on a bed or couch is not a fall) |
 | STOP / START (vehicles) | moved for ≥ 1.5 s across at least one car length, then still for ≥ 2 s, and the reverse |
 | TURN_LEFT / TURN_RIGHT / U_TURN / REVERSE | heading change of the vehicle's ground path, from the driver's point of view; a U-turn sweeps sideways, reversing stays on one line |
-| GET_IN / GET_OUT | a person's track ends or starts next to a vehicle that then drives off, or had just arrived |
 | person STOP / START | someone stands still for ≥ 2 s after walking |
 
 Every rule was developed on the benchmark's dev split only.

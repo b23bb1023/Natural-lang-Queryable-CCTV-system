@@ -57,9 +57,9 @@ Other options:
 | Command | What it does |
 |---|---|
 | `python scripts/eval_external.py --suite --jobs 4` | memory-level metrics (event precision / recall, tracking, counts) on the labelled external clips |
-| `python scripts/enrich_memory.py --memory memory` | recompute derived events (falls, vehicle stops / starts / turns, getting in and out, pauses) on an existing memory |
+| `python scripts/enrich_memory.py --memory memory` | recompute derived events (falls, vehicle stops / starts / turns, pauses) on an existing memory |
 | `python scripts/merge_memories.py --out memory_all memory_a/ memory_b/` | merge memories built in parallel |
-| `python scripts/make_examples.py` | figures of correctly answered questions: original frame and the memory's boxes |
+| `python scripts/make_demo_media.py` | the README's demo clips: video with the memory's boxes, the question and the system's answer |
 | `pytest -q` | unit tests (no weights or datasets needed) |
 
 ## Where files go

@@ -69,7 +69,7 @@ are small and close together (a few hundredths apart), so do not threshold raw c
 ## events
 | column | meaning |
 |---|---|
-| `type` | `ENTER`, `EXIT` (people, vehicles, animals), `LOITER` (people), `APPEAR` (object placed / put back), `DISAPPEAR` (object taken), `MOVE` (object moved elsewhere; `meta.from_box`, `meta.to_box`), `ABANDON` (owner went away for 10 s). Derived after the build (`enrich.py`, `meta.derived = 1`): `STOP`, `START` (vehicles: moved >= 1.5 s, travelling at least one box width, then still >= 2 s, and the reverse; label `person` with `meta.pause`: someone still >= 2 s after walking), `GET_IN`, `GET_OUT` (label person, `meta.vehicle_id`), `TURN_LEFT`, `TURN_RIGHT`, `U_TURN`, `REVERSE` (vehicles: heading change of the ground path, driver's left / right) |
+| `type` | `ENTER`, `EXIT` (people, vehicles, animals), `LOITER` (people), `APPEAR` (object placed / put back), `DISAPPEAR` (object taken), `MOVE` (object moved elsewhere; `meta.from_box`, `meta.to_box`), `ABANDON` (owner went away for 10 s). Derived after the build (`enrich.py`, `meta.derived = 1`): `STOP`, `START` (vehicles: moved >= 1.5 s, travelling at least one box width, then still >= 2 s, and the reverse; label `person` with `meta.pause`: someone still >= 2 s after walking), `TURN_LEFT`, `TURN_RIGHT`, `U_TURN`, `REVERSE` (vehicles: heading change of the ground path, driver's left / right) |
 | `t`, `t_lo`, `t_hi` | representative time and uncertainty interval (for DISAPPEAR: last verified presence .. first visible absence) |
 | `entity_id` | the thing the event is about |
 | `actor_id` | object events: the person who placed / took / owns it (nearest person at the time), may be NULL |
