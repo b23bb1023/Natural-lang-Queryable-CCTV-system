@@ -1,0 +1,11 @@
+Benchmark questions, answers and tools
+
+Open tier (questions on MEVA, GMDCSA-24 and Wikimedia Commons videos) and all tools in tools/:
+Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Attribute this benchmark and the source dataset (see SOURCES.md).
+
+Research tier (questions on UrbanTracker, CAVIAR, PIROPO and Mall videos, and GMDCSA-24 questions built from
+OmniFall's CC BY-NC 4.0 timed labels): derived from annotations whose authors allow research / non-commercial use only. These questions may be used for non-commercial
+research only, under the terms of the source datasets (see SOURCES.md).
+
+Videos are not part of this release. Each video stays under its own source licence (see SOURCES.md).

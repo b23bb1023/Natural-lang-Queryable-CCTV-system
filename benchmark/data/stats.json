@@ -1,0 +1,61 @@
+{
+ "name": "CCTV-MemQA",
+ "version": "1.0.0-rc2",
+ "seed": 20261130,
+ "videos": 90,
+ "questions": 182,
+ "hours": 1.64,
+ "by_split": {
+  "test": 146,
+  "dev": 36
+ },
+ "by_task": {
+  "event_occurrence": 112,
+  "event_counting": 1,
+  "existence": 34,
+  "counting": 27,
+  "recognition": 8
+ },
+ "by_capability": {
+  "object_interaction": 26,
+  "vehicle_motion": 21,
+  "people": 31,
+  "vehicles": 27,
+  "animals": 17,
+  "falls": 60
+ },
+ "by_source": {
+  "MEVA": 47,
+  "UrbanTracker": 39,
+  "CAVIAR": 10,
+  "PIROPO": 4,
+  "Mall": 5,
+  "Wikimedia Commons": 17,
+  "GMDCSA-24": 60
+ },
+ "by_answer_type": {
+  "yesno": 146,
+  "count": 28,
+  "label": 8
+ },
+ "yesno_balance": {
+  "True": 79,
+  "False": 67
+ },
+ "by_tier": {
+  "open": 124,
+  "research": 58
+ },
+ "by_category": {
+  "objects": 26,
+  "vehicles": 48,
+  "people": 91,
+  "animals": 17
+ },
+ "timing_questions": 16,
+ "timing_by_category": {
+  "people": 6,
+  "objects": 4,
+  "vehicles": 6
+ }
+}

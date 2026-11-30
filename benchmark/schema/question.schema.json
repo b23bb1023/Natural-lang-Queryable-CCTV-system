@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Benchmark question",
+  "type": "object",
+  "required": [
+    "qid",
+    "video_id",
+    "split",
+    "question",
+    "task",
+    "capability",
+    "answer_type",
+    "answer",
+    "evidence",
+    "provenance",
+    "conditions",
+    "tier",
+    "category"
+  ],
+  "properties": {
+    "qid": {
+      "type": "string",
+      "description": "unique id: <video id with / replaced by ->-<number>"
+    },
+    "video_id": {
+      "type": "string",
+      "description": "key into videos.jsonl"
+    },
+    "split": {
+      "enum": [
+        "dev",
+        "test"
+      ],
+      "description": "by video: no video has questions in both splits"
+    },
+    "question": {
+      "type": "string",
+      "description": "the question as a user would type it"
+    },
+    "task": {
+      "enum": [
+        "existence",
+        "counting",
+        "event_occurrence",
+        "event_counting",
+        "temporal_localization",
+        "recognition"
+      ]
+    },
+    "capability": {
+      "enum": [
+        "people",
+        "vehicles",
+        "animals",
+        "object_interaction",
+        "falls",
+        "vehicle_motion"
+      ]
+    },
+    "answer_type": {
+      "enum": [
+        "yesno",
+        "count",
+        "timestamp",
+        "label"
+      ]
+    },
+    "answer": {
+      "description": "yesno: boolean; count: integer; timestamp: {windows: [[t_lo, t_hi], ...]} in seconds from the start of the video (or of its segment); label: list of accepted names",
+      "oneOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "object",
+          "required": [
+            "windows"
+          ],
+          "properties": {
+            "windows": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          }
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "tolerance": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "count questions: allowed absolute error"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "number"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      },
+      "description": "time spans (seconds) where the labelled events happen; empty for 'no' answers and clip-level labels"
+    },
+    "time_filter": {
+      "type": "object",
+      "description": "present when the question names a clock time: after_s / at_s in seconds and the clock string used in the question"
+    },
+    "template": {
+      "type": "string",
+      "description": "generator template id (for analysis only)"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source",
+        "label",
+        "label_quality"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "label_quality": {
+          "enum": [
+            "audited",
+            "training",
+            "title",
+            "unknown"
+          ]
+        },
+        "negative": {
+          "type": "string",
+          "description": "why a 'no' answer is safe"
+        }
+      }
+    },
+    "conditions": {
+      "type": "object",
+      "description": "copied from the video entry: source, scene, setting, sensor, resolution, camera_motion, viewpoint, crowd"
+    },
+    "tier": {
+      "enum": [
+        "open",
+        "research"
+      ],
+      "description": "release tier (see SOURCES.md)"
+    },
+    "category": {
+      "enum": [
+        "objects",
+        "animals",
+        "vehicles",
+        "people"
+      ],
+      "description": "reported category"
+    }
+  }
+}

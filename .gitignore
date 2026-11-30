@@ -1,0 +1,48 @@
+# --- large local folders (see models/README.md and data/README.md for how to get their contents) ---
+/models/*
+!/models/README.md
+/data/*
+!/data/README.md
+/outputs/
+/memory/
+/memory_external/
+/memory_bench/
+/memory_*/
+/backups/
+
+# --- benchmark: keep the released files, not local videos ---
+/benchmark/videos/
+
+# --- Python / tooling ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- editors / OS ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- media and model files that should never be committed ---
+*.pt
+*.onnx
+*.ts
+*.safetensors
+*.npz
+*.avi
+*.mp4
+*.webm
+*.mpg
+*.ogv
+*.db
+*.log

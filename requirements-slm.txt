@@ -1,0 +1,8 @@
+# The small-language-model query translator (optional: without it the rule-based parser is used).
+# Apple silicon (fastest, ~130 ms per question):
+mlx>=0.32 ; sys_platform == "darwin" and platform_machine == "arm64"
+mlx-lm>=0.32 ; sys_platform == "darwin" and platform_machine == "arm64"
+# Any platform (transformers + LoRA adapter) and fine-tuning:
+peft>=0.20
+accelerate>=1.0
+lm-format-enforcer>=0.11

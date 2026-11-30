@@ -1,0 +1,900 @@
+{
+ "summary": {
+  "questions": 179,
+  "answered": 179,
+  "abstained": 0,
+  "accuracy": 0.743,
+  "category_macro": 0.7694,
+  "count_exact_accuracy": 0.2857,
+  "grounded_yes_accuracy": 0.5075,
+  "grounded_yes_n": 67
+ },
+ "breakdown": {
+  "all": {
+   "all": {
+    "n": 179,
+    "accuracy": 0.743
+   }
+  },
+  "answer_type": {
+   "count": {
+    "n": 28,
+    "accuracy": 0.4643
+   },
+   "label": {
+    "n": 8,
+    "accuracy": 0.875
+   },
+   "yesno": {
+    "n": 143,
+    "accuracy": 0.7902
+   }
+  },
+  "camera_motion": {
+   "static": {
+    "n": 179,
+    "accuracy": 0.743
+   }
+  },
+  "capability": {
+   "animals": {
+    "n": 17,
+    "accuracy": 0.8824
+   },
+   "falls": {
+    "n": 60,
+    "accuracy": 0.7833
+   },
+   "object_interaction": {
+    "n": 26,
+    "accuracy": 0.7692
+   },
+   "people": {
+    "n": 28,
+    "accuracy": 0.6429
+   },
+   "vehicle_motion": {
+    "n": 21,
+    "accuracy": 0.7619
+   },
+   "vehicles": {
+    "n": 27,
+    "accuracy": 0.6296
+   }
+  },
+  "category": {
+   "animals": {
+    "n": 17,
+    "accuracy": 0.8824
+   },
+   "objects": {
+    "n": 26,
+    "accuracy": 0.7692
+   },
+   "people": {
+    "n": 88,
+    "accuracy": 0.7386
+   },
+   "vehicles": {
+    "n": 48,
+    "accuracy": 0.6875
+   }
+  },
+  "sensor": {
+   "infrared": {
+    "n": 1,
+    "accuracy": 1.0
+   },
+   "visible": {
+    "n": 178,
+    "accuracy": 0.7416
+   }
+  },
+  "setting": {
+   "indoor": {
+    "n": 112,
+    "accuracy": 0.7768
+   },
+   "outdoor": {
+    "n": 67,
+    "accuracy": 0.6866
+   }
+  },
+  "source": {
+   "CAVIAR": {
+    "n": 7,
+    "accuracy": 0.7143
+   },
+   "GMDCSA-24": {
+    "n": 60,
+    "accuracy": 0.7833
+   },
+   "MEVA": {
+    "n": 47,
+    "accuracy": 0.766
+   },
+   "Mall": {
+    "n": 5,
+    "accuracy": 0.0
+   },
+   "PIROPO": {
+    "n": 4,
+    "accuracy": 1.0
+   },
+   "UrbanTracker": {
+    "n": 39,
+    "accuracy": 0.6667
+   },
+   "Wikimedia Commons": {
+    "n": 17,
+    "accuracy": 0.8824
+   }
+  },
+  "task": {
+   "counting": {
+    "n": 27,
+    "accuracy": 0.4815
+   },
+   "event_counting": {
+    "n": 1,
+    "accuracy": 0.0
+   },
+   "event_occurrence": {
+    "n": 109,
+    "accuracy": 0.7706
+   },
+   "existence": {
+    "n": 34,
+    "accuracy": 0.8529
+   },
+   "recognition": {
+    "n": 8,
+    "accuracy": 0.875
+   }
+  },
+  "viewpoint": {
+   "elevated": {
+    "n": 78,
+    "accuracy": 0.6538
+   },
+   "eye_level": {
+    "n": 60,
+    "accuracy": 0.7833
+   },
+   "frontal": {
+    "n": 3,
+    "accuracy": 1.0
+   },
+   "ground_trail_camera": {
+    "n": 17,
+    "accuracy": 0.8824
+   },
+   "high": {
+    "n": 17,
+    "accuracy": 0.7647
+   },
+   "overhead_fisheye": {
+    "n": 4,
+    "accuracy": 1.0
+   }
+  }
+ },
+ "per_question": [
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G331-011::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.bus.G331-011::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.17-15-00.17-20-00.school.G299-009::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G331-014::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G331-019::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G331-022::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G331-033::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.school.G424-031::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.17-15-00.17-20-00.school.G299-023::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G331-035::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.bus.G331-030::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.11-20-00.11-25-00.school.G330-031::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G340-012::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.17-30-05.17-35-05.hospital.G341-024::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G340-014::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G340-015::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G340-024::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G340-027::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.16-50-00.16-55-00.bus.G340-030::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-12.10-10-01.10-15-01.school.G423-024::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.17-15-00.17-20-00.school.G299-025::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-12.10-10-01.10-15-01.school.G423-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.17-30-05.17-35-05.hospital.G341-025::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.11-20-00.11-25-00.school.G330-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.14-55-00.15-00-00.school.G421-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-12.10-10-01.10-15-01.school.G423-012::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.17-15-00.17-20-00.school.G299-014::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-12.10-10-01.10-15-01.school.G423-014::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-12.10-10-01.10-15-01.school.G423-026::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-07.17-00-00.17-05-00.bus.G506-028::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.17-30-05.17-35-05.hospital.G341-032::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.11-20-00.11-25-00.school.G330-023::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.bus.G331-014::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.school.G424-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.school.G424-004::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.school.G424-007::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.school.G424-010::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.school.G424-015::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-15.15-15-00.15-20-00.school.G424-018::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-15.14-55-00.15-00-00.school.G421-029::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-07.17-30-05.17-35-05.hospital.G341-033::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-09.10-40-00.10-45-00.school.G419-017::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-11.11-20-00.11-25-00.school.G330-003::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.14-55-00.15-00-00.school.G421-003::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-11.17-15-00.17-20-00.school.G299-016::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "meva-2018-03-15.14-55-00.15-00-00.school.G421-025::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "meva-2018-03-15.14-55-00.15-00-00.school.G421-030::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-rouen-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-stmarc-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-sherbrooke-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-atrium-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-rouen-002::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-stmarc-002::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-rouen-003::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-stmarc-003::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-rouen-004::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-stmarc-004::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-sherbrooke-004::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-rouen-005::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-stmarc-005::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-rouen-006::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-stmarc-006::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-rouen-008::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-rouen-009::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-sherbrooke-007::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-rouen-010::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-sherbrooke-008::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-rouen-011::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-stmarc-011::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-sherbrooke-009::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-atrium-007::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "piropo-omni1B_test2-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "mall-mall-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-rouen-012::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-stmarc-012::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-sherbrooke-010::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "urbantracker-stmarc-008::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-sherbrooke-006::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-atrium-004::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-stmarc-009::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-atrium-005::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-stmarc-010::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-atrium-006::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-sherbrooke-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-atrium-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "caviar-OneLeaveShop1front-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "caviar-OneStopMoveEnter1cor-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "caviar-OneStopMoveEnter1front-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-sherbrooke-003::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-sherbrooke-005::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "urbantracker-atrium-003::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "caviar-OneLeaveShop1cor-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "caviar-OneLeaveShop1cor-007::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "caviar-OneLeaveShop1front-005::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "caviar-OneStopMoveEnter1cor-010::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "piropo-omni1B_test2-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "mall-mall-002::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "piropo-omni1B_test2-003::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "piropo-omni1B_test2-004::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "mall-mall-003::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "mall-mall-004::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "mall-mall-005::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "animals-wolf_trail_camera-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-canada_lynx_trail_camera-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-canada_geese_trail_camera-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-fox_family_cam-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-black_bear_trail_camera-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-small_mammals_camera_trap-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-wolf_trail_camera-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-canada_lynx_trail_camera-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-canada_geese_trail_camera-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-fox_family_cam-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-cat_meowing_into_camera-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-black_bear_trail_camera-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-weasel_trail_camera-002::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "animals-jaguarundi_camera_trap-002::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-cat_meowing_into_camera-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "animals-weasel_trail_camera-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "animals-jaguarundi_camera_trap-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-adl-02-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-adl-03-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-adl-08-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-fall-01-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-fall-11-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-02-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-14-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-15-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-16-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-04-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-08-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-09-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-13-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-16-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-20-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-23-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-24-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-03-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-08-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-09-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-13-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-20-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-fall-05-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-fall-07-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s3-fall-17-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s4-adl-01-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s4-adl-03-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s4-adl-11-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s4-adl-20-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s4-fall-01-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s4-fall-03-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s4-fall-05-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s4-fall-07-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-adl-07-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-adl-11-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-adl-14-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-adl-16-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-fall-05-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s1-fall-12-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-05-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-12-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-19-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-adl-23-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-05-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-11-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-14-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-18-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-19-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s2-fall-21-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-01-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-05-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-19-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-adl-21-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s3-fall-12-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s3-fall-13-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s3-fall-16-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s3-fall-19-001::natural::0",
+   "correct": false
+  },
+  {
+   "qid": "gmdcsa24-s4-adl-15-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s4-adl-19-001::natural::0",
+   "correct": true
+  },
+  {
+   "qid": "gmdcsa24-s4-fall-10-001::natural::0",
+   "correct": true
+  }
+ ]
+}
