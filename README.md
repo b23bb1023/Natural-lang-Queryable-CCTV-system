@@ -7,7 +7,7 @@ a clip as evidence.
 <table>
 <tr>
 <td><img src="docs/images/demo_fall.gif" alt="Has anyone fallen down? Yes, person #1 fell at 19:30:04" width="100%"></td>
-<td><img src="docs/images/demo_pickup.gif" alt="Did anyone pick up a bag? Yes, the bag disappeared at 16:50:24, taken by person #7" width="100%"></td>
+<td><img src="docs/images/demo_animal.gif" alt="Was any animal spotted? Yes, a lynx, from 06:12:00 to 06:12:05" width="100%"></td>
 </tr>
 </table>
 
@@ -66,8 +66,8 @@ never tuned on, and every answer was checked against the dataset's human labels.
 <sub>Same camera, four minutes later</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/images/demo_animal.gif" alt="Was any animal spotted?" width="100%"><br>
-<b>"Was any animal spotted?"</b><br>Yes. A lynx, from 06:12:00 to 06:12:05.<br>
+<td width="50%"><img src="docs/images/demo_bear.gif" alt="Did any animal come by?" width="100%"><br>
+<b>"Did any animal come by?"</b><br>Yes. A bear, last seen at 06:12:51.<br>
 <sub>Trail camera, 1080p</sub></td>
 <td width="50%"><img src="docs/images/demo_count.jpg" alt="How many people were in the room at 9:15:06 am?" width="100%"><br>
 <b>"How many people were in the room at 9:15:06 am?"</b><br>2 people.<br>
@@ -80,13 +80,11 @@ labels:
 
 | Question | Answer | Camera |
 |---|---|---|
-| Did anyone put a bag down? | Yes. The bag was placed at 16:50:19, by person #7. | bus-station waiting room |
-| Did anyone take anything after 4:52 pm? | Yes. The briefcase disappeared at 16:53:32, near person #34. | bus-station waiting room |
 | Did any car drive off after 4:51 pm? | Yes. A car started moving at 16:53:34. | bus-station car park |
 | Did a bus go by? | No. | street corner, Rouen |
 | Did someone take a tumble? | Yes. Person #1 fell at 19:30:10. | home camera |
+| Did anyone fall? | No. | home camera, another clip |
 | Any animals on camera? | Yes. A fox. | wildlife camera |
-| Did any animal come by? | Yes. A bear, last seen at 06:12:51. | trail camera |
 
 ## How it works
 
@@ -183,7 +181,7 @@ Per-category breakdowns, the timing results and the error analysis are in [docs/
 pip install -r requirements.txt -r requirements-slm.txt
 python scripts/download_models.py                       # vision models into models/
 python build_memory.py --source my_camera.mp4 --start "2026-11-05 16:55:00"
-python ask.py "did anyone leave a bag behind after 5 pm?"
+python ask.py "did anyone fall after 5 pm?"
 python app.py                                           # web interface
 ```
 

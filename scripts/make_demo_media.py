@@ -27,9 +27,6 @@ OUT = os.path.join(paths.ROOT, "docs", "images")
 COLOURS = {"person": (60, 200, 60), "vehicle": (255, 160, 40), "animal": (60, 140, 255), "object": (230, 60, 230)}
 
 DEMOS = [
-    dict(name="pickup", video="meva/2018-03-07.16-50-00.16-55-00.bus.G331", q="Did anyone pick up a bag?",
-         a="Yes. The bag disappeared at 16:50:24; taken by person #7.", t=(21.0, 26.5), crop=(1440, 130, 1920, 570),
-         kinds={"person", "object"}, focus={22, 7}, focus_only=True, width=400),
     dict(name="drive_off", video="meva/2018-03-07.16-50-00.16-55-00.bus.G340", q="Did a car drive off?",
          a="Yes. The SUV started moving at 16:50:08.", t=(6.0, 12.5), crop=(640, 20, 1360, 300),
          kinds={"vehicle"}, focus={10}, focus_only=True, width=560),
@@ -40,6 +37,9 @@ DEMOS = [
          a="Yes. Person #1 fell at 19:30:04.", t=(2.4, 6.4), crop=None, kinds={"person"}, focus={1}, width=480),
     dict(name="animal", video="animals/canada_lynx_trail_camera", q="Was any animal spotted?",
          a="Yes. A lynx, from 06:12:00 to 06:12:05.", t=(0.4, 4.8), crop=None,
+         kinds={"animal"}, focus={1}, width=480),
+    dict(name="bear", video="animals/black_bear_trail_camera", q="Did any animal come by?",
+         a="Yes. A bear, last seen at 06:12:51.", t=(14.0, 19.0), crop=(120, 80, 1240, 800),
          kinds={"animal"}, focus={1}, width=480),
     dict(name="count", video="piropo/omni1B_test2", q="How many people were in the room at 9:15:06 am?",
          a="2 people.", t=(6.68, 6.68), crop=None, kinds={"person"}, focus=set(), width=480, still=True),
