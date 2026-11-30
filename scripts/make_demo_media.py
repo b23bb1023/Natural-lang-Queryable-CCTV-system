@@ -30,9 +30,9 @@ DEMOS = [
     dict(name="drive_off", video="meva/2018-03-07.16-50-00.16-55-00.bus.G340", q="Did a car drive off?",
          a="Yes. The SUV started moving at 16:50:08.", t=(6.0, 12.5), crop=(640, 20, 1360, 300),
          kinds={"vehicle"}, focus={10}, focus_only=True, width=560),
-    dict(name="stop", video="meva/2018-03-07.16-50-00.16-55-00.bus.G340", q="Did a car stop after 4:53 pm?",
-         a="Yes. The SUV stopped at 16:54:11.", t=(248.8, 255.6), crop=(100, 20, 740, 240),
-         kinds={"vehicle"}, focus={57}, focus_only=True, width=560),
+    dict(name="street", video="urbantracker/rouen", q="Did any car pass through the scene?",
+         a="Yes. Car #13 entered at 08:10:01.", t=(0.6, 6.6), crop=None,
+         kinds={"vehicle"}, focus={13}, width=480, colors=160),
     dict(name="fall", video="gmdcsa24/s2-fall-23", q="Has anyone fallen down?",
          a="Yes. Person #1 fell at 19:30:04.", t=(2.4, 6.4), crop=None, kinds={"person"}, focus={1}, width=480),
     dict(name="animal", video="animals/canada_lynx_trail_camera", q="Was any animal spotted?",
@@ -142,7 +142,7 @@ def make(d, fps_out=6):
         cv2.imwrite(path, frames[0], [cv2.IMWRITE_JPEG_QUALITY, 85])
     else:
         path = os.path.join(OUT, f"demo_{d['name']}.gif")
-        ims = [Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)).quantize(colors=96, method=Image.Quantize.MEDIANCUT)
+        ims = [Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)).quantize(colors=d.get("colors", 96), method=Image.Quantize.MEDIANCUT)
                for fr in frames]
         ims[0].save(path, save_all=True, append_images=ims[1:], duration=int(1000 / fps_out), loop=0, optimize=True)
     print(path, len(frames), "frames", os.path.getsize(path) // 1024, "KB")

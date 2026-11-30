@@ -61,9 +61,9 @@ never tuned on, and every answer was checked against the dataset's human labels.
 <td width="50%"><img src="docs/images/demo_drive_off.gif" alt="Did a car drive off?" width="100%"><br>
 <b>"Did a car drive off?"</b><br>Yes. The SUV started moving at 16:50:08.<br>
 <sub>Car park outside a bus station, 1080p</sub></td>
-<td width="50%"><img src="docs/images/demo_stop.gif" alt="Did a car stop after 4:53 pm?" width="100%"><br>
-<b>"Did a car stop after 4:53 pm?"</b><br>Yes. The SUV stopped at 16:54:11.<br>
-<sub>Same camera, four minutes later</sub></td>
+<td width="50%"><img src="docs/images/demo_street.gif" alt="Did any car pass through the scene?" width="100%"><br>
+<b>"Did any car pass through the scene?"</b><br>Yes. Car #13 entered at 08:10:01.<br>
+<sub>Street intersection, Rouen</sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="docs/images/demo_bear.gif" alt="Did any animal come by?" width="100%"><br>
